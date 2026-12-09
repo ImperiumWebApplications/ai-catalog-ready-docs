@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AI Catalog Ready</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1a1f36; background: #f8fafc; margin: 0; line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px; }
+    nav a { margin-right: 18px; color: #008060; text-decoration: none; font-weight: 600; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 28px; margin-top: 24px; }
+    h1 { margin-bottom: 6px; color: #0f172a; }
+    h2 { margin-top: 24px; font-size: 19px; color: #0f172a; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="./index.html">Overview</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./support.html">Support</a>
+    </nav>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 9, 2026 · <strong>Publisher:</strong> AmplifyOrgs</p>
+
+      <h2>1. Data We Access</h2>
+      <p>When a merchant installs AI Catalog Ready, the app requests only minimal catalog and storefront scopes (<code>read_products</code>, <code>write_products</code>, <code>read_themes</code>, <code>write_app_proxy</code>) via Shopify Managed Installation. We read public product catalog metadata (titles, descriptions, variants, SKUs, barcodes, prices, image alt text, and public review rating metafields) to compute AI readiness scores and write merchant-approved summaries back to Shopify Metafields.</p>
+
+      <h2>2. Zero Customer Personal Data (Zero PII)</h2>
+      <p>AI Catalog Ready does <strong>not</strong> request customer, order, checkout, or payment scopes. We do not collect, process, sell, or store any shopper personally identifiable information (PII) in any external database.</p>
+
+      <h2>3. Stateless Storage Architecture</h2>
+      <p>All generated AI product summaries (<code>ai_catalog_ready.ai_summary</code>) and store policies (<code>ai_catalog_ready.store_profile</code>) are stored exclusively inside the merchant's own Shopify store Metafields. Our serverless APIs exchange short-lived Shopify App Bridge session tokens in memory per request and do not persist offline access tokens or catalog snapshots externally.</p>
+
+      <h2>4. Mandatory Shopify GDPR &amp; Compliance Webhooks</h2>
+      <p>We maintain cryptographically verified (HMAC-SHA256) webhook handlers for <code>customers/data_request</code>, <code>customers/redact</code>, <code>shop/redact</code>, and <code>app/uninstalled</code>. Because zero customer or merchant catalog data is stored externally, redaction requests require no external data purge and are acknowledged immediately.</p>
+
+      <h2>5. Security</h2>
+      <p>All communication occurs over HTTPS/TLS. Embedded Shopify Admin sessions are validated via App Bridge HS256 JWT signatures, strict dynamic CSP <code>frame-ancestors</code> headers per shop, and HMAC-SHA256 verification on all App Proxy and webhook requests.</p>
+
+      <h2>6. Contact &amp; Data Requests</h2>
+      <p>For privacy inquiries, contact <a href="mailto:adityasingh222247@gmail.com">adityasingh222247@gmail.com</a>.</p>
+    </div>
+  </div>
+</body>
+</html>
